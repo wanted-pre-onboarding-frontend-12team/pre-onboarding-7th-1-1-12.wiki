@@ -19,6 +19,8 @@
 
 ### 프로젝트 관리 방법 & 브랜치 컨벤션 설정
 
+Base by. [Git Flow](https://techblog.woowahan.com/2553/) 
+
 ```javascript
 main(root) // 최종 제출 브랜치
   -> develop  // 초기 설정만 완료된 dev 브랜치 -> 각 staged 마다 정제된 best practice 코드가 누적되는 브랜치
@@ -30,6 +32,10 @@ main(root) // 최종 제출 브랜치
 - PR(Pull Request) 등록 시, 타겟 브렌치가 `main` or `develop` 브랜치가 아닌 지 확인 권고 !
   - `main` 이나 `develop` 은 팀원들의 동의가 이뤄진 커밋만 머지되도록 합니다.
   - 그 외 `본인 브랜치(본인의 root 브랜치) <- 본인 브랜치로부터 파생된 하위 브랜치`로 PR을 올리는 경우는 자유롭게 진행해도 무방합니다.
+- 해당 방식을 설정한 이유
+  
+  - 이유 1 작성해주세요.
+
 
 <br />
 
