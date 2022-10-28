@@ -44,3 +44,11 @@
   - [ ] 투두 리스트의 개별 아이템 우측에 수정버튼이 존재하고 해당 버튼을 누르면 수정모드가 활성화되고 투두 리스트의 내용을 수정할 수 있도록 해주세요
   - [ ] 수정모드에서는 개별 아이템의 우측에 제출버튼과 취소버튼이 표시되며 해당 버튼을 통해서 수정 내용을 제출하거나 수정을 취소할 수 있도록 해주세요
   - [ ] 투두 리스트의 개별 아이템 우측에 삭제버튼이 존재하고 해당 버튼을 누르면 투두 리스트가 삭제되도록 해주세요
+
+## 참고한 레퍼런스 모음
+
+- [styled-components - createGlobalStyle Prettier 코드 포맷팅 적용이 안될 경우](https://github.com/styled-components/vscode-styled-components/issues/175)
+
+- [styled-components - CustomTheme Context 를 적용하는 방법(in. TypeScript)](https://medium.com/rbi-tech/theme-with-styled-components-and-typescript-209244ec15a3) 
+
+- [styled-components - Intellisense 인식이 안될 경우(in. TypeScript)](https://github.com/styled-components/vscode-styled-components/issues/347) 
