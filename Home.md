@@ -2,7 +2,7 @@
 
 ## 원티드 프론트 프리온보딩 7차 12 TEAM - Assignment 1 WIKI 👋🏻
 
-> Week 1-1 주제 : 사전과제 Best Practice 산출(with. `동료학습`)
+> Assignment 1 주제 : [사전과제](https://github.com/walking-sunset/selection-task) Best Practice 산출(+@ `동료학습에 대해 생각하고 적용하기`)
 
 
 <br />
